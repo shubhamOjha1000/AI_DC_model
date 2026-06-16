@@ -1,0 +1,2 @@
+src/aiconfigurator/systems/**/INCOMPLETE.txt -filter -diff -merge text
+src/aiconfigurator/systems/**/*.parquet diff=parquet -text
